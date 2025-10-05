@@ -1,0 +1,135 @@
+/* Import playful Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap');
+
+.select-pet {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-family: 'Fredoka One', cursive;
+
+  /* Wall (top) peach + Ground (bottom) pink */
+  background: linear-gradient(to bottom, #FBD7B3 50%, #FAD2C9 50%);
+}
+
+.select-pet-content {
+  background: rgba(255, 255, 255, 0.75); /* soft glass effect */
+  padding: 40px 60px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+
+  /* Floating animation */
+  animation: float 3s ease-in-out infinite;
+}
+
+.select-pet h1 {
+  font-size: 2.8rem;
+  color: #333;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+}
+
+.pet-options {
+  display: flex;
+  gap: 50px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.pet-card {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.pet-card:hover {
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.pet-card img {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+.pet-card p {
+  font-size: 1.2rem;
+  color: #702720;
+  margin: 0;
+}
+
+/* Floating animation for content */
+@keyframes float {
+  0%   { transform: translateY(0px); }
+  50%  { transform: translateY(-8px); }
+  100% { transform: translateY(0px); }
+}
+
+/* -------------------------- */
+/* Name input box styling only */
+/* -------------------------- */
+
+.name-pet input {
+  font-family: 'Fredoka One', cursive;
+  font-size: 1.4rem;
+  padding: 15px 10px;
+  border: 3px solid #FF9F80;
+  border-radius: 20px;
+  outline: none;
+  background: rgba(255, 255, 255, 0.25);
+  color: #702720;
+  text-align: center;
+  width: 250px;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.name-pet input:focus {
+  border-color: #FF6F61;
+  box-shadow: 0 0 15px rgba(255, 111, 97, 0.6);
+  transform: scale(1.05);
+}
+
+.name-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.name-buttons button {
+  font-family: 'Fredoka One', cursive;
+  font-size: 1.1rem;
+  padding: 10px 20px;
+  border-radius: 15px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.start-btn {
+  background: linear-gradient(45deg, #FF9F80, #FF6F61);
+  color: white;
+  box-shadow: 0 5px 15px rgba(255, 111, 97, 0.5);
+}
+
+.start-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(255, 111, 97, 0.7);
+}
+
+.back-btn {
+  background: #FFE3D3;
+  color: #702720;
+}
+
+.back-btn:hover {
+  transform: scale(1.05);
+  background: #FFD1B3;
+}

@@ -1,0 +1,58 @@
+/* Import playful Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap');
+
+.home {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+  /* Playful font */
+  font-family: 'Fredoka One', cursive;
+
+  /* Wall (top) peach + Ground (bottom) pink */
+  background: linear-gradient(to bottom, #FBD7B3 50%, #FAD2C9 50%);
+}
+
+.home-content {
+  background: rgba(255, 255, 255, 0.75); /* soft glass effect */
+  padding: 40px 60px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+
+  /* subtle floating animation */
+  animation: float 3s ease-in-out infinite;
+}
+
+.home h1 {
+  font-size: 2.8rem;
+  color: #333;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+}
+
+.home button {
+  background: #ff6f61;
+  color: white;
+  font-size: 1.3rem;
+  padding: 14px 30px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.3s ease, background 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 5px 15px rgba(255, 111, 97, 0.4);
+}
+
+.home button:hover {
+  background: #e85c50;
+  transform: scale(1.1);
+  box-shadow: 0 8px 20px rgba(255, 111, 97, 0.6);
+}
+
+/* Floating animation for content */
+@keyframes float {
+  0%   { transform: translateY(0px); }
+  50%  { transform: translateY(-8px); }
+  100% { transform: translateY(0px); }
+}
